@@ -1,0 +1,2 @@
+# No external packages required. Uses Python standard library (tkinter).
+python>=3.8
